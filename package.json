@@ -1,0 +1,47 @@
+{
+    "name": "kirby-blueprint-sort",
+    "displayName": "kirby-blueprint-sort",
+    "description": "Context-aware sorting for Kirby CMS blueprints",
+    "version": "0.0.1",
+    "publisher": "erik-siemund",
+    "engines": {
+        "vscode": "^1.115.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "kirby-blueprint-sort.sortBlueprint",
+                "title": "Sort Kirby Blueprint"
+            }
+        ],
+        "keybindings": [
+            {
+                "command": "kirby-blueprint-sort.sortBlueprint",
+                "key": "ctrl+shift+alt+s",
+                "mac": "cmd+shift+alt+s",
+                "when": "editorLangId == yaml"
+            }
+        ]
+    },
+    "scripts": {
+        "lint": "eslint .",
+        "pretest": "npm run lint",
+        "test": "vscode-test"
+    },
+    "devDependencies": {
+        "@types/mocha": "^10.0.10",
+        "@types/node": "22.x",
+        "@types/vscode": "^1.115.0",
+        "@vscode/test-cli": "^0.0.12",
+        "@vscode/test-electron": "^2.5.2",
+        "eslint": "^9.39.3"
+    },
+    "dependencies": {
+        "yaml": "^2.8.3"
+    }
+}
