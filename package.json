@@ -6,7 +6,7 @@
     "publisher": "eriksiemund",
     "repository": {
         "type": "git",
-        "url": "https://github.com/eriksiemund/kirby-blueprint-sort"
+        "url": "https://github.com/Gemini-Services/kirby-blueprint-sort"
     },
     "engines": {
         "vscode": "^1.115.0"
