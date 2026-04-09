@@ -4,6 +4,7 @@
     "description": "Context-aware sorting for Kirby CMS blueprints",
     "version": "0.0.1",
     "publisher": "erik-siemund",
+    "repository": "https://github.com/eriksiemund/kirby-blueprint-sort",
     "engines": {
         "vscode": "^1.115.0"
     },
